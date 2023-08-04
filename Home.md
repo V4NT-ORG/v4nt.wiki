@@ -1,1 +1,1 @@
-Welcome to the whateveritworks.org-launchpad wiki!
+The homepage and launchpad for whateveritworks.org listing all available instances.
